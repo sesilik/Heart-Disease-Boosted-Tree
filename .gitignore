@@ -1,0 +1,32 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# SQLite temporary files
+*.sqlite-wal
+*.sqlite-shm
+
+# Model files (OPTIONAL: keep if you want them tracked)
+*.pkl
+*.joblib
+
+# Plots (OPTIONAL — keep only final)
+outputs/*.png
+
+# Logs
+*.log
+
